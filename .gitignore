@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.next/
+
+# Environment
+.env*.local
+
+# Output
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+npm-debug.log*
